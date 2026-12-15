@@ -1,0 +1,61 @@
+---
+---
+{% assign venue = site.data.venues[entry.abbr] %}
+{% assign equal_count = entry.equal_contributors | plus: 0 %}
+<div class="paper" id="{{ entry.key | escape }}">
+  <span class="paper-index">[{{ entry.category | slice: 0 | upcase }}{{ index }}]</span>
+  <div class="paper-body">
+    <h4>{{ entry.title | escape }}</h4>
+    <div class="paper-authors">
+      {%- for author in entry.author_array -%}
+        {%- unless forloop.first -%}
+          {%- if forloop.length > 2 %}, {% endif -%}
+          {%- if forloop.last %} and {% endif -%}
+        {%- endunless -%}
+        {{ author.first | escape }} {{ author.last | escape }}
+        {%- if forloop.index <= equal_count -%}<sup>*</sup>{%- endif -%}
+      {%- endfor -%}
+      {% if equal_count > 0 %}<span class="equal-note">* Equal contribution</span>{% endif %}
+    </div>
+    <div class="paper-venue">
+      {% if entry.category == 'preprint' %}
+        arXiv:{{ entry.eprint }}, {{ entry.year }}
+      {% else %}
+        {% if entry.abbr %}{{ entry.abbr | escape }} {{ entry.year }} · {% endif %}
+        {{ venue.name | default: entry.journal | default: entry.booktitle | escape }}
+        {%- unless entry.abbr %},&nbsp;{{ entry.year }}{% endunless %}
+        {% if entry.note %} · {{ entry.note | escape }}{% endif %}
+      {% endif %}
+    </div>
+    <div class="paper-resources">
+      <div class="paper-links">
+        {% if entry.pdf or entry.eprint %}
+          {% if entry.eprint %}
+            {% assign pdf = entry.eprint | prepend: 'https://arxiv.org/pdf/' %}
+          {% elsif entry.pdf contains '://' %}
+            {% assign pdf = entry.pdf %}
+          {% else %}
+            {% assign pdf = entry.pdf | prepend: '/assets/pdf/' | relative_url %}
+          {% endif %}
+          <a href="{{ pdf | escape }}">PDF</a>
+        {% endif %}
+        {% if entry.slides %}
+          <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}">Slides</a>
+        {% endif %}
+        {% if entry.artifact %}
+          <a href="{{ entry.artifact }}" title="Artifact Evaluated" aria-label="AE (Artifact Evaluated)">AE</a>
+        {% endif %}
+        {% if entry.award %}
+          <a class="paper-award" href="{{ entry.award }}"><i class="fas fa-trophy" aria-hidden="true"></i> {{ entry.award_name }}</a>
+        {% endif %}
+      </div>
+      {% if venue.core or venue.ccf %}
+        <span class="paper-ranks">
+          {%- if venue.core %}CORE {{ venue.core }}{% endif -%}
+          {%- if venue.core and venue.ccf %} · {% endif -%}
+          {%- if venue.ccf %}CCF {{ venue.ccf }}{% endif -%}
+        </span>
+      {% endif %}
+    </div>
+  </div>
+</div>

@@ -2,38 +2,17 @@
 layout: about
 title: About
 permalink: /
-subtitle:  >
-
-profile: false
-  # align: right
-  # image: prof_pic.jpg
-  # image_circular: false # crops the image to make it circular
-  # more_info: >
-    # <p>555 your office number</p>
-    # <p>123 your address street</p>
-    # <p>Your City, State 12345</p>
-
-selected_papers: 
-  enable: true # includes a list of papers marked as "selected={true}"
-  scrollabel: true
-  limit: 3
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+navbar: false
 
 service:
   enabled: true
 ---
 
-<!-- 第一行：个人简介 + 联系方式（左） + 头像（右） -->
-<div style="display: flex; gap: 2rem; align-items: center; margin-bottom: 2rem;">
-
-  <!-- 左侧：简介 + 联系方式 -->
-  <div style="flex: 3;">
+<div class="bio">
+  <img class="portrait" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Han Su" width="160" height="213">
+  <div>
     <p>
-      I am currently a <strong>Postdoctoral Researcher</strong> at
+      I am currently a Postdoctoral Researcher at
       <a href="https://group-mmm.org/index.html">Group MMM</a>, National Institute of Informatics (NII), Tokyo,
       working with <a href="https://group-mmm.org/~ichiro/">Prof. Ichiro Hasuo</a>.
       I received my Ph.D. from the Institute of Software, Chinese Academy of Sciences (ISCAS),
@@ -58,17 +37,12 @@ service:
       </li>
     </ul>
 
-    <div style="text-align: center; font-size: 0.8rem; margin-top: 0.6rem; font-weight: 600;">
-      <a href="mailto:suhan@ios.ac.cn" style="margin: 0 8px;">Email</a> ·
-      <a href="https://scholar.google.com/citations?user=7mBkXNMAAAAJ" target="_blank" style="margin: 0 8px;">Google Scholar</a> ·
-      <a href="https://orcid.org/0000-0003-4260-8340" target="_blank" style="margin: 0 8px;">ORCID</a> ·
-      <a href="https://dblp.org/pid/23/3419-3.html" target="_blank" style="margin: 0 8px;">dblp</a> ·
-      <a href="{{ site.baseurl }}/assets/cv/main.pdf" target="_blank" style="margin: 0 8px;">CV</a>
+    <div class="contact-links">
+      <a href="mailto:suhan@ios.ac.cn">Email</a>
+      <a href="https://scholar.google.com/citations?user=7mBkXNMAAAAJ" target="_blank">Google Scholar</a>
+      <a href="https://orcid.org/0000-0003-4260-8340" target="_blank">ORCID</a>
+      <a href="https://dblp.org/pid/23/3419-3.html" target="_blank">dblp</a>
+      <a href="{{ site.baseurl }}/assets/cv/main.pdf" target="_blank">CV</a>
     </div>
-  </div>
-
-  <!-- 右侧：照片 -->
-  <div style="flex: 1;">
-    <img src="{{ site.baseurl }}/assets/img/prof_pic.jpg" alt="Han SU" style="width: 160px; border-radius: 8px; margin-top: -2.5rem;" />
   </div>
 </div>

@@ -18,9 +18,10 @@ pages="3--20",
 abstract="Modern cyber-physical systems are complex, and requirements are often written in Signal Temporal Logic (STL). Writing the right STL is difficult in practice; engineers benefit from concrete executions that illustrate what a specification actually admits. Trace synthesis addresses this need, but a single witness rarely suffices to understand intent or explore edge cases---diverse satisfying behaviors are far more informative. We introduce diversified trace synthesis: the automatic generation of sets of behaviorally diverse traces that satisfy a given STL formula. Building on a MILP encoding of STL and system model, we formalize three complementary diversification objectives---Boolean distance, random Boolean distance, and value distance---all captured by an objective function and solved iteratively. We implement these ideas in STLts-Div, a lightweight Python tool that integrates with Gurobi.",
 isbn="978-3-032-26204-2",
 doi = "10.1007/978-3-032-26204-2_1",
-selected = {true},
-abbr = {FM 2026},
-preview = {fm2026.jpg},
+category = {conference},
+abbr = {FM},
+equal_contributors = {2},
+arxiv = {2603.17293},
 pdf = {STLTraceSyn/paper.pdf},
 bibtex_show = {true},
 note = {Invited paper}
@@ -43,9 +44,9 @@ numpages = {11},
 keywords = {Reactive System, Runtime Enforcement, Signal Temporal Logic, Timed Automata, Timed Transducer},
 location = {Irvine, CA, USA},
 series = {HSCC '25},
-selected = {true},
-abbr = {HSCC 2025},
-preview = {hscc2025.jpg},
+category = {conference},
+abbr = {HSCC},
+arxiv = {2502.11584},
 award = {https://hscc.acm.org/2025/hscc-best-paper-award/},
 award_name = {Best Paper Finalist},
 pdf = {RuntimeEnforce/paper.pdf},
@@ -73,16 +74,14 @@ address="Cham",
 pages="229--247",
 abstract="Switching controllers play a pivotal role in directing hybrid systems (HSs) towards the desired objective, embodying a ``correct-by-construction'' approach to HS design. Identifying these objectives is thus crucial for the synthesis of effective switching controllers. While most of existing works focus on safety and liveness, few of them consider timing constraints. In this paper, we delves into the synthesis of switching controllers for HSs that meet system objectives given by a fragment of STL, which essentially corresponds to a reach-avoid problem with timing constraints. Our approach involves iteratively computing the state sets that can be driven to satisfy the reach-avoid specification with timing constraints. This technique supports to create switching controllers for both constant and non-constant HSs. We validate our method's soundness, and confirm its relative completeness for a certain subclass of HSs. Experiment results affirms the efficacy of our approach.",
 isbn="978-3-031-71177-0",
-selected = {true},
-abbr = {FM 2024},
-preview = {fm2024.jpg},
+category = {conference},
+abbr = {FM},
+arxiv = {2406.16588},
 doi = {10.1007/978-3-031-71177-0_15},
 pdf = {SwitchControl/paper.pdf},
 slides = {SwitchControl/talk.pdf},
 bibtex_show = {true}
 }
-
-@article{Zhan_Su_Yang_Gu_2024, title={Reset controller synthesis: a correct-by-construction way to the design of CPS}, volume={2}, DOI={10.1017/cbp.2024.5}, journal={Research Directions: Cyber-Physical Systems}, author={Zhan, Naijun and Su, Han and Yang, Mengfei and Gu, Bin}, year={2024}, pages={e7}} <div></div>
 
 @article{10.1145/3586051,
 author = {Feng, Shenghua and Chen, Mingshuai and Su, Han and Kaminski, Benjamin Lucien and Katoen, Joost-Pieter and Zhan, Naijun},
@@ -101,10 +100,53 @@ month = apr,
 articleno = {99},
 numpages = {31},
 keywords = {almost-sure termination, lower bounds, probabilistic programs, quantitative verification, uniform integrability, weakest preexpectations},
-selected = {true},
-abbr = {OOPSLA 2023},
+category = {conference},
+abbr = {OOPSLA},
+arxiv = {2302.06082},
 pdf = {LowerBound/paper.pdf},
-slides = {LowerBound/slide.pdf},
-preview = {oopsla2023.jpg}
+slides = {LowerBound/slide.pdf}
+}
+
+@article{FengSu2026Tolerant,
+  title = {Tolerant Barrier Certificates for Stochastic Systems},
+  author = {Feng, Shenghua and Su, Han and Wu, Hao and An, Jie and Chen, Mingshuai and Zhan, Naijun},
+  journal = {IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems},
+  volume = {45},
+  number = {11},
+  year = {2026},
+  note = {EMSOFT 2026 special issue},
+  category = {journal},
+  abbr = {TCAD},
+  pdf = {https://lcs.ios.ac.cn/%7Eznj/papers/emsoft2026-unsafe_tolerant_barrier_certificates_for_stochastic_systems__no_app__revise_%20%282%29.pdf}
+}
+
+@article{Zhan_Su_Yang_Gu_2024,
+  title = {Reset controller synthesis: a correct-by-construction way to the design of CPS},
+  author = {Zhan, Naijun and Su, Han and Yang, Mengfei and Gu, Bin},
+  journal = {Research Directions: Cyber-Physical Systems},
+  volume = {2},
+  year = {2024},
+  pages = {e7},
+  doi = {10.1017/cbp.2024.5},
+  category = {journal},
+  pdf = {https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B20B88924373CE14D92669EC8046B64C/S2753851624000050a.pdf/reset_controller_synthesis_a_correctbyconstruction_way_to_the_design_of_cps.pdf}
+}
+
+@misc{Su2023Delay,
+  title = {Reset Controller Synthesis by Reach-avoid Analysis for Delay Hybrid Systems},
+  author = {Su, Han and Zhu, Jiyu and Feng, Shenghua and Bai, Yunjun and Gu, Bin and Liu, Jiang and Yang, Mengfei and Zhan, Naijun},
+  year = {2023},
+  category = {preprint},
+  archiveprefix = {arXiv},
+  eprint = {2309.05908}
+}
+
+@misc{Liu2023Reset,
+  title = {Correct-by-Construction for Hybrid Systems by Synthesizing Reset Controller},
+  author = {Liu, Jiang and Su, Han and Bai, Yunjun and Gu, Bin and Xue, Bai and Yang, Mengfei and Zhan, Naijun},
+  year = {2023},
+  category = {preprint},
+  archiveprefix = {arXiv},
+  eprint = {2309.05906}
 }
 

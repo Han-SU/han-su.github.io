@@ -1,0 +1,15 @@
+# ICORE 2026 (https://portal.core.edu.au/conf-ranks/) and CCF 2026
+# (https://www.ccf.org.cn/Academic_Evaluation/By_category/).
+FM:
+  name: International Symposium on Formal Methods
+  core: B
+  ccf: A
+HSCC:
+  name: "International Conference on Hybrid Systems: Computation and Control"
+  ccf: B
+OOPSLA:
+  name: Proceedings of the ACM on Programming Languages
+  core: A
+  ccf: A
+TCAD:
+  ccf: A

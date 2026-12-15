@@ -1,0 +1,17 @@
+<section class="paper-list" aria-labelledby="publications">
+  <h2 id="publications">Publications</h2>
+
+  <h3>Conference papers</h3>
+  {% bibliography --template publication --group_by none --query @*[category=conference] %}
+
+  <h3>Journal papers</h3>
+  {% bibliography --template publication --group_by none --query @*[category=journal] %}
+
+  <h3>arXiv preprints</h3>
+  {% bibliography --template publication --group_by none --query @*[category=preprint] %}
+
+  <p class="rank-note">
+    Rankings follow <a href="https://portal.core.edu.au/conf-ranks/">ICORE 2026</a>
+    and <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/">CCF 2026</a>.
+  </p>
+</section>

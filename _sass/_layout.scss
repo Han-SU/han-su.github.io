@@ -38,13 +38,211 @@ body.sticky-bottom-footer {
   }
 }
 
-// TODO: redefine content layout.
+// Latin variable font from @fontsource-variable/exo-2 (OFL 1.1).
+@font-face {
+  font-family: "Exo 2";
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/exo-2/exo-2.woff2") format("woff2");
+}
+
+body.homepage {
+  --global-bg-color: #fdfaf6;
+  --global-text-color: #000;
+  --global-theme-color: #394783;
+  --global-hover-color: var(--global-theme-color);
+  --global-divider-color: rgba(0, 0, 0, 0.14);
+  font-family: "Exo 2", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 1.03125rem;
+  font-weight: 400;
+  line-height: 1.53;
+
+  h2 {
+    font-weight: 600;
+  }
+
+  h1 {
+    font-size: clamp(2.4rem, 7vw, 2.95rem);
+    font-weight: 700;
+
+    span[lang="zh-Hans"] {
+      font-size: 0.8em;
+      font-weight: 600;
+    }
+  }
+
+  strong {
+    font-weight: 600;
+  }
+
+  .bio li strong {
+    font-weight: 700;
+  }
+
+  a {
+    text-underline-offset: 0.15em;
+  }
+
+  .bio ul,
+  .service ul {
+    padding-left: 1.3em;
+  }
+}
+
+.bio {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1.25rem;
+
+  .portrait {
+    border-radius: 8px;
+    margin: 0 1rem 2rem 0;
+  }
+
+  a {
+    font-weight: 500;
+  }
+
+  .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.25rem;
+    font-size: 0.96rem;
+  }
+
+  @media (max-width: 700px) {
+    display: block;
+
+    .portrait {
+      float: right;
+      width: 25%;
+      max-width: 125px;
+      height: auto;
+      margin: 0.25rem 0 0.75rem 1rem;
+    }
+  }
+}
 
 /******************************************************************************
  * Publications
  ******************************************************************************/
 
-// TODO: redefine publications layout.
+.paper-list {
+  margin: 2.25rem 0;
+
+  h3 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem 0 0.9rem;
+    font-size: 1.32rem;
+    font-weight: 600;
+
+    &::after {
+      content: "";
+      flex: 1;
+      border-top: 1px solid var(--global-divider-color);
+    }
+  }
+
+  .bibliography {
+    list-style: none;
+    padding: 0;
+  }
+
+  li + li {
+    margin-top: 1.35rem;
+  }
+
+  .paper {
+    display: grid;
+    grid-template-columns: 2.75rem minmax(0, 1fr);
+  }
+
+  .paper-index {
+    font-weight: 600;
+    font-size: 0.9em;
+  }
+
+  h4 {
+    margin-bottom: 0.2rem;
+    font-size: inherit;
+    line-height: 1.35;
+    font-weight: 600;
+  }
+
+  .paper-venue {
+    margin-top: 0.1rem;
+    font-size: 0.9375rem;
+  }
+
+  .rank-note,
+  .equal-note {
+    font-size: 0.88rem;
+  }
+
+  .paper-ranks,
+  .equal-note {
+    white-space: nowrap;
+  }
+
+  .equal-note {
+    display: inline-block;
+    margin-left: 0.5rem;
+  }
+
+  .paper-ranks {
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .paper-resources,
+  .paper-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .paper-resources {
+    margin-top: 0.4rem;
+    justify-content: space-between;
+
+    @media (max-width: 600px) {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+    }
+  }
+
+  .paper-links {
+    min-width: 0;
+
+    a {
+      display: inline-block;
+      padding: 0.16rem 0.48rem;
+      border: 1px solid color-mix(in srgb, currentColor 45%, transparent);
+      border-radius: 3px;
+      color: var(--global-theme-color);
+      font-size: 0.85rem;
+      font-weight: 600;
+      line-height: 1.35;
+
+      &:hover,
+      &:focus-visible {
+        background-color: color-mix(in srgb, currentColor 9%, transparent);
+        border-color: currentColor;
+        text-decoration: none;
+      }
+    }
+
+    .paper-award {
+      background-color: color-mix(in srgb, currentColor 7%, transparent);
+    }
+  }
+}
 
 /*****************************************************************************
 * Projects
