@@ -13,3 +13,7 @@ OOPSLA:
   ccf: A
 TCAD:
   ccf: A
+TACAS: # CCF lists TACAS under ETAPS
+  name: International Conference on Tools and Algorithms for the Construction and Analysis of Systems
+  core: A
+  ccf: B
